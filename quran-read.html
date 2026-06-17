@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المصحف | El Huda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700;900&family=Poppins:wght@300;400;600;800&family=Amiri+Quran&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+</head>
+<body data-lang="ar">
+<canvas id="bg3d"></canvas>
+<div class="pattern"></div>
+<header class="topbar">
+  <a class="brand" href="index.html">
+    <img class="logo-img" src="assets/logo.png" alt="Al-Huda logo">
+    <div>
+      <h1 data-i18n="brand">الهُدى</h1>
+      <small data-i18n="brand_sub">EL HUDA</small>
+    </div>
+  </a>
+  <div class="topbar-end">
+  <nav class="links" id="navLinks">
+    <a href="index.html" data-i18n="nav_home" class="">الرئيسية</a>
+    <a href="quran.html" data-i18n="nav_quran" class="current">القرآن</a>
+    <a href="prayer.html" data-i18n="nav_prayer" class="">الصلاة</a>
+    <a href="hadiths.html" data-i18n="nav_hadiths" class="">أحاديث</a>
+    <a href="duas-dhikr.html" data-i18n="nav_duas" class="">أدعية وأذكار</a>
+    <a href="stories.html" data-i18n="nav_stories" class="">قصص الأنبياء</a>
+    <a href="articles.html" data-i18n="nav_articles" class="">مقالات</a>
+    <a href="about.html" data-i18n="nav_about" class="">من نحن</a>
+    <a href="tools.html" data-i18n="nav_tools" class="">أدوات</a>
+  </nav>
+  <div style="display:flex; align-items:center; gap:14px;">
+    <div class="lang-switch">
+      <select id="langSelect" aria-label="Language">
+        <option value="ar">AR</option>
+        <option value="fr">FR</option>
+        <option value="en">EN</option>
+      </select>
+    </div>
+    <div class="theme-wrap">
+    <button class="theme-toggle" id="themeToggle" title="Theme">🎨</button>
+    <div class="theme-panel" id="themePanel">
+      <button class="theme-option active" data-theme="dark" id="th-dark"><span class="theme-swatch swatch-dark"></span>Dark</button>
+      <button class="theme-option" data-theme="dark-warm" id="th-darkwarm"><span class="theme-swatch swatch-dark-warm"></span>Dark Warm</button>
+      <button class="theme-option" data-theme="black" id="th-black"><span class="theme-swatch swatch-black"></span>Pure Black</button>
+      <button class="theme-option" data-theme="light" id="th-light"><span class="theme-swatch swatch-light"></span>Light</button>
+    </div>
+  </div>
+  <button class="menu-toggle" id="menuToggle" aria-label="menu">☰</button>
+  </div>
+</div>
+</header>
+<a class="back-link" href="quran.html" data-i18n="back_quran">← العودة إلى القرآن</a>
+<section class="page-hero" style="min-height:26vh;">
+  <h2 data-i18n="quran_hub_read_h">المصحف</h2>
+</section>
+<section>
+  <div class="quran-controls">
+    <label data-i18n="quran_select_label" for="surahSelect">اختر السورة:</label>
+    <select id="surahSelect"></select>
+    
+  </div>
+  <div class="quran-toolbar">
+  <div class="group">
+    <label data-i18n="font_label">حجم الخط</label>
+    <button class="tool-btn" id="fontDec" data-i18n="font_dec">أ-</button>
+    <button class="tool-btn" id="fontInc" data-i18n="font_inc">أ+</button>
+  </div>
+  <div class="group">
+    <label data-i18n="mushaf_style_label">نوع الخط</label>
+    <select id="mushafStyle">
+      <option value="quran-uthmani" data-i18n="style_uthmani">الرسم العثماني</option>
+      <option value="quran-simple" data-i18n="style_simple">الرسم المبسط</option>
+      <option value="quran-tajweed" data-i18n="style_tajweed">تلوين التجويد</option>
+      <option value="quran-page" data-i18n="style_page">مصحف (صفحة)</option>
+    </select>
+  </div>
+</div>
+  <div class="quran-toolbar" id="marksLegend" style="display:none;">
+    <span data-i18n="mark_label">علامات الحفظ:</span>
+    <button class="tool-btn mark-btn" data-color="memorize" data-i18n="mark_memorize" style="border-color:#e9c46a;">للحفظ</button>
+    <button class="tool-btn mark-btn" data-color="review" data-i18n="mark_review" style="border-color:#e76f51;">للمراجعة</button>
+    <button class="tool-btn mark-btn" data-color="done" data-i18n="mark_done" style="border-color:#2a9d8f;">تم حفظه</button>
+    <button class="tool-btn mark-btn" data-color="" data-i18n="mark_clear">إزالة</button>
+  </div>
+  <div class="tajweed-legend" id="tajweedLegend" style="display:none;">
+    <strong data-i18n="tajweed_legend_title">دليل ألوان التجويد</strong>
+    <div class="tw-legend-row"><span class="tw-swatch tw-ghunnah"></span><span data-i18n="tw_ghunnah">غُنّة</span></div>
+    <div class="tw-legend-row"><span class="tw-swatch tw-qalqalah"></span><span data-i18n="tw_qalqalah">قلقلة</span></div>
+    <div class="tw-legend-row"><span class="tw-swatch tw-madd_normal"></span><span data-i18n="tw_madd">مدّ</span></div>
+    <div class="tw-legend-row"><span class="tw-swatch tw-ikhfa"></span><span data-i18n="tw_ikhfa">إخفاء/إقلاب</span></div>
+    <div class="tw-legend-row"><span class="tw-swatch tw-idgham"></span><span data-i18n="tw_idgham">إدغام</span></div>
+    <div class="tw-legend-row"><span class="tw-swatch tw-ham_wasl"></span><span data-i18n="tw_hamzat">همزة وصل / حروف ساكنة</span></div>
+    <p class="tw-disclaimer" data-i18n="tajweed_disclaimer">الألوان تقريبية لمساعدة القارئ، ولا تُعتبر مرجعًا دقيقًا لأحكام التجويد — يُرجى الرجوع لمصحف تجويد معتمد أو معلم متخصص.</p>
+  </div>
+  
+  <div id="quran-ayat" class="mode-read"></div>
+</section>
+<footer>
+  <div class="daily-label" data-i18n="daily_label">خاطرة اليوم</div>
+  <div class="daily-quote" id="daily-quote"></div>
+  <div class="social-bar">
+    <a class="social-btn discord" href="https://discord.com" target="_blank" rel="noopener">💬 Discord</a>
+    <a class="social-btn instagram" href="https://instagram.com" target="_blank" rel="noopener">📸 Instagram</a>
+    <a class="social-btn tiktok" href="https://tiktok.com" target="_blank" rel="noopener">🎵 TikTok</a>
+  </div>
+  <div class="brand-line">الهُدى · El Huda</div>
+  <p data-i18n="footer_quote">«وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ»</p>
+  <p style="margin-top:10px;" data-i18n="footer_rights">© 2026 الهُدى. جميع الحقوق محفوظة.</p>
+</footer>
+<script src="lang.js"></script>
+<script src="content.js"></script>
+<script src="render.js"></script>
+<script src="quran.js" defer></script>
+<script src="effects.js" defer></script>
+</body>
+</html>
