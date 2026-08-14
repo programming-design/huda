@@ -177,14 +177,34 @@ function renderAll(){
   renderAsma();
   renderFaq();
   renderLibrary();
+  activateRevealElements();
+}
+
+/* ============ Global reveal: activates .reveal and .anim-card on ALL pages ============ */
+function activateRevealElements(){
+  const items = document.querySelectorAll('.reveal:not(.in), .anim-card:not(.in):not(.vis)');
+  if(!items.length) return;
+  if('IntersectionObserver' in window){
+    const obs = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          e.target.classList.add('in');
+          obs.unobserve(e.target);
+        }
+      });
+    }, {threshold:0.05, rootMargin:'0px 0px -20px 0px'});
+    items.forEach(el => obs.observe(el));
+  } else {
+    items.forEach(el => el.classList.add('in'));
+  }
 }
 
 /* ============ Init: fire after DOM + all scripts ready ============ */
 if(document.readyState === 'loading'){
-  document.addEventListener('DOMContentLoaded', renderAll);
+  document.addEventListener('DOMContentLoaded', ()=>{ renderAll(); if(typeof lucide!=='undefined') lucide.createIcons(); });
 } else {
-  // Already loaded (e.g. script tag at bottom)
   renderAll();
+  if(typeof lucide!=='undefined') lucide.createIcons();
 }
 
-document.addEventListener('langchange', renderAll);
+document.addEventListener('langchange', ()=>{ renderAll(); if(typeof lucide!=='undefined') lucide.createIcons(); });

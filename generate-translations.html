@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مولّد الترجمات | El Huda</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#060f0a;color:#e8d5a3;font-family:'Tajawal',sans-serif;padding:28px;direction:rtl;}
+h1{font-size:1.6rem;color:#d4af6a;margin-bottom:4px;}
+.sub{opacity:.5;font-size:.88rem;margin-bottom:26px;line-height:1.7;}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+@media(max-width:650px){.grid{grid-template-columns:1fr;}}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(212,175,106,.2);border-radius:16px;padding:22px;margin-bottom:18px;}
+.card h3{font-size:.95rem;color:#d4af6a;margin-bottom:14px;}
+label{font-size:.8rem;opacity:.6;display:block;margin-bottom:5px;}
+input,select{width:100%;padding:10px 14px;border-radius:10px;border:1px solid rgba(212,175,106,.25);background:rgba(255,255,255,.05);color:#e8d5a3;font-size:.88rem;outline:none;margin-bottom:12px;font-family:'Tajawal',sans-serif;}
+input:focus,select:focus{border-color:#b8860b;}
+input[type=password]{font-family:monospace;}
+.btn{width:100%;padding:12px;border-radius:11px;border:none;cursor:pointer;font-family:'Tajawal',sans-serif;font-weight:700;font-size:.95rem;transition:.2s;display:flex;align-items:center;justify-content:center;gap:7px;margin-bottom:10px;}
+.btn-gold{background:linear-gradient(135deg,#b8860b,#d4a012);color:#1a1108;}
+.btn-gold:hover{opacity:.9;}
+.btn-gold:disabled{opacity:.35;cursor:not-allowed;}
+.btn-outline{background:rgba(255,255,255,.06);color:#d4af6a;border:1px solid rgba(212,175,106,.25);}
+.btn-outline:hover{border-color:#b8860b;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px;}
+.stat{background:rgba(212,175,106,.07);border-radius:12px;padding:12px;text-align:center;border:1px solid rgba(212,175,106,.1);}
+.stat-n{font-size:1.7rem;font-weight:900;color:#d4af6a;font-family:'Poppins';}
+.stat-l{font-size:.7rem;opacity:.5;margin-top:2px;}
+.bar-bg{background:rgba(255,255,255,.07);border-radius:8px;height:9px;margin:10px 0;overflow:hidden;}
+.bar{height:100%;background:linear-gradient(90deg,#b8860b,#e8c040);border-radius:8px;width:0%;transition:width .4s;}
+.log{background:rgba(0,0,0,.4);border-radius:10px;padding:12px;font-size:.78rem;font-family:monospace;max-height:240px;overflow-y:auto;line-height:1.9;margin-top:10px;}
+.ok{color:#5ac891;}.info{color:#adf;}.err{color:#e77;}.warn{color:#fc0;}
+.lang-row{display:flex;gap:10px;margin-bottom:14px;}
+.lang-badge{flex:1;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:8px;font-size:.83rem;display:flex;align-items:center;justify-content:center;gap:6px;}
+.dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;}
+.dw{background:#555;} .dr{background:#f90;animation:bl .7s infinite;} .dd{background:#5c8;} .de{background:#e55;}
+@keyframes bl{0%,100%{opacity:1}50%{opacity:.3}}
+.result{display:none;background:rgba(90,200,145,.06);border:1px solid rgba(90,200,145,.2);border-radius:12px;padding:18px;margin-top:12px;}
+.result h3{color:#5ac891;margin-bottom:8px;font-size:.95rem;}
+.result p{font-size:.82rem;opacity:.65;line-height:1.7;margin-bottom:12px;}
+.dl-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.tip{background:rgba(212,175,106,.06);border:1px solid rgba(212,175,106,.14);border-radius:10px;padding:12px;font-size:.8rem;line-height:1.8;opacity:.8;margin-top:14px;}
+code{background:rgba(255,255,255,.1);padding:1px 6px;border-radius:4px;font-family:monospace;font-size:.85em;}
+.prog-section{display:none;}
+</style>
+</head>
+<body>
+<h1>⚙️ مولّد ترجمات i18next</h1>
+<p class="sub">
+  تشغّل هذه الأداة <strong>مرة واحدة فقط</strong> — تولّد ملفات JSON جاهزة لـ i18next.<br>
+  بعدها الترجمة تعمل <strong>فورياً بدون API ولا سيرفر</strong> لكل الزوار.
+</p>
+
+<div class="stats">
+  <div class="stat"><div class="stat-n" id="sT">698</div><div class="stat-l">مفتاح ترجمة</div></div>
+  <div class="stat"><div class="stat-n" id="sB">~24</div><div class="stat-l">دفعة API</div></div>
+  <div class="stat"><div class="stat-n" id="sC">~$0.05</div><div class="stat-l">تكلفة مرة واحدة</div></div>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <h3>🔑 الإعداد</h3>
+    <label>مفتاح Anthropic API</label>
+    <input type="password" id="apiKey" placeholder="sk-ant-api03-...">
+    <label>النموذج</label>
+    <select id="model">
+      <option value="claude-haiku-4-5-20251001">Claude Haiku — أسرع وأرخص ✓</option>
+      <option value="claude-sonnet-4-6">Claude Sonnet — أدق</option>
+    </select>
+    <label>حجم الدفعة</label>
+    <select id="bsize">
+      <option value="60">60 مفتاح/دفعة (موصى به)</option>
+      <option value="40">40 مفتاح/دفعة (أكثر دقة)</option>
+      <option value="80">80 مفتاح/دفعة (أسرع)</option>
+    </select>
+    <button class="btn btn-gold" id="startBtn" onclick="startAll()">▶ ابدأ الترجمة</button>
+    <button class="btn btn-outline" onclick="loadExisting()">📂 استخدم الملفات الموجودة</button>
+    <div class="tip">
+      المفتاح يُستخدم محلياً في متصفحك فقط.<br>
+      <a href="https://console.anthropic.com" target="_blank" style="color:#d4af6a">console.anthropic.com</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>📊 التقدم</h3>
+    <div class="lang-row">
+      <div class="lang-badge"><span class="dot dw" id="dotFR"></span>🇫🇷 Français</div>
+      <div class="lang-badge"><span class="dot dw" id="dotEN"></span>🇬🇧 English</div>
+    </div>
+    <div class="prog-section" id="progSection">
+      <div style="display:flex;justify-content:space-between;font-size:.8rem;margin-bottom:3px;">
+        <span id="progLabel">في الانتظار...</span>
+        <span id="progPct" style="font-family:'Poppins';color:#d4af6a;font-weight:600">0%</span>
+      </div>
+      <div class="bar-bg"><div class="bar" id="progBar"></div></div>
+      <div class="log" id="logBox"></div>
+    </div>
+    <div class="result" id="resultBox">
+      <h3>✅ اكتملت الترجمة!</h3>
+      <p>حمّل الملفين وضعهما في <code>translations/fr/translation.json</code> و <code>translations/en/translation.json</code></p>
+      <div class="dl-row">
+        <button class="btn btn-outline" onclick="dl('fr')">⬇ fr/translation.json</button>
+        <button class="btn btn-outline" onclick="dl('en')">⬇ en/translation.json</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tip">
+  <strong>بعد التحميل:</strong> ضع الملفين في مجلدَي
+  <code>translations/fr/</code> و <code>translations/en/</code>
+  ثم ارفع الموقع — الترجمة تعمل فوراً لكل زائر بدون أي تكلفة. 🎉
+</div>
+
+<script>
+// ── AR translations from lang.js (loaded at runtime)
+let AR_KEYS = {};
+let results = { fr: {}, en: {} };
+
+// Load AR data from existing translation file
+async function loadARKeys() {
+  try {
+    const res = await fetch('translations/ar/translation.json');
+    AR_KEYS = await res.json();
+    const count = Object.keys(AR_KEYS).length;
+    document.getElementById('sT').textContent = count;
+    const bsize = parseInt(document.getElementById('bsize').value);
+    document.getElementById('sB').textContent = '~' + (Math.ceil(count/bsize)*2);
+    document.getElementById('sC').textContent = '$' + (count*2*0.000038).toFixed(3);
+    return AR_KEYS;
+  } catch(e) {
+    log('err', 'تعذّر تحميل translations/ar/translation.json');
+    return {};
+  }
+}
+
+// ── Translate batch via Claude API
+async function translateBatch(pairs, lang, apiKey, model) {
+  // pairs = [{key, value}, ...]
+  const names = { fr: 'French', en: 'English' };
+  const indexed = pairs.map((p,i) => `${i}|||${p.value}`).join('\n');
+
+  const res = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'x-api-key': apiKey,
+      'anthropic-version': '2023-06-01',
+      'anthropic-dangerous-direct-browser-access': 'true'
+    },
+    body: JSON.stringify({
+      model,
+      max_tokens: 4000,
+      messages: [{
+        role: 'user',
+        content: `Translate each Arabic line to ${names[lang]}.
+- Keep INDEX||| prefix exactly
+- One output line per input line  
+- Keep emojis, HTML tags like <i data-lucide="...">, numbers, ﷺ unchanged
+- Islamic terms: Allah, ${lang==='fr'?'Coran':'Quran'}, hadith stay natural in ${names[lang]}
+- UI labels must be concise
+- Quran verses: translate the meaning naturally
+- Return ONLY the translated lines, nothing else
+
+${indexed}`
+      }]
+    })
+  });
+
+  if (!res.ok) throw new Error(`API ${res.status}: ${(await res.text()).slice(0,100)}`);
+  const data = await res.json();
+  const raw  = data.content.map(b => b.text||'').join('');
+
+  const out = pairs.map(p => p.value); // fallback = original
+  raw.split('\n').forEach(line => {
+    const m = line.match(/^(\d+)\|\|\|(.+)$/);
+    if (m) {
+      const i = parseInt(m[1]);
+      if (i >= 0 && i < out.length) out[i] = m[2].trim();
+    }
+  });
+  return out;
+}
+
+function chunk(arr, n) {
+  const r = [];
+  for (let i=0;i<arr.length;i+=n) r.push(arr.slice(i,i+n));
+  return r;
+}
+
+function log(type, msg) {
+  const el = document.getElementById('logBox');
+  const d  = document.createElement('div');
+  d.className = type; d.textContent = msg;
+  el.appendChild(d);
+  el.scrollTop = el.scrollHeight;
+}
+
+function setDot(lang, cls) {
+  document.getElementById('dot'+lang.toUpperCase()).className = 'dot ' + cls;
+}
+function setProg(pct, label) {
+  document.getElementById('progBar').style.width   = Math.min(pct,100)+'%';
+  document.getElementById('progPct').textContent   = Math.round(pct)+'%';
+  if (label) document.getElementById('progLabel').textContent = label;
+}
+
+async function startAll() {
+  const apiKey = document.getElementById('apiKey').value.trim();
+  if (!apiKey.startsWith('sk-ant-')) {
+    document.getElementById('apiKey').style.borderColor = '#e55';
+    return;
+  }
+  const model = document.getElementById('model').value;
+  const bsize = parseInt(document.getElementById('bsize').value);
+
+  document.getElementById('startBtn').disabled = true;
+  document.getElementById('progSection').style.display = 'block';
+
+  // Load AR keys
+  log('info', '📂 تحميل مفاتيح الترجمة العربية...');
+  await loadARKeys();
+  const pairs = Object.entries(AR_KEYS).map(([k,v]) => ({key:k, value:v}));
+  log('ok', `✓ ${pairs.length} مفتاح جاهز للترجمة`);
+
+  const batches   = chunk(pairs, bsize);
+  const totalSteps = batches.length * 2;
+  let   step       = 0;
+
+  // ── FR
+  setDot('fr', 'dr');
+  log('info', `🇫🇷 ترجمة الفرنسية — ${batches.length} دفعة`);
+  for (let i=0; i<batches.length; i++) {
+    try {
+      const translated = await translateBatch(batches[i], 'fr', apiKey, model);
+      batches[i].forEach((p,j) => results.fr[p.key] = translated[j]);
+      log('ok', `✓ FR [${i+1}/${batches.length}] — ${batches[i].length} مفتاح`);
+    } catch(e) {
+      log('err', `✗ FR [${i+1}]: ${e.message}`);
+    }
+    step++;
+    setProg((step/totalSteps)*100, `🇫🇷 الفرنسية — دفعة ${i+1}/${batches.length}`);
+    await new Promise(r=>setTimeout(r,300));
+  }
+  setDot('fr','dd');
+  log('ok', `✅ FR — ${Object.keys(results.fr).length} ترجمة`);
+
+  // ── EN
+  setDot('en','dr');
+  log('info', `🇬🇧 ترجمة الإنجليزية — ${batches.length} دفعة`);
+  for (let i=0; i<batches.length; i++) {
+    try {
+      const translated = await translateBatch(batches[i], 'en', apiKey, model);
+      batches[i].forEach((p,j) => results.en[p.key] = translated[j]);
+      log('ok', `✓ EN [${i+1}/${batches.length}] — ${batches[i].length} مفتاح`);
+    } catch(e) {
+      log('err', `✗ EN [${i+1}]: ${e.message}`);
+    }
+    step++;
+    setProg((step/totalSteps)*100, `🇬🇧 الإنجليزية — دفعة ${i+1}/${batches.length}`);
+    await new Promise(r=>setTimeout(r,300));
+  }
+  setDot('en','dd');
+  log('ok', `✅ EN — ${Object.keys(results.en).length} ترجمة`);
+
+  setProg(100,'✅ اكتمل!');
+  log('info', `🎉 انتهى! FR:${Object.keys(results.fr).length} | EN:${Object.keys(results.en).length}`);
+  document.getElementById('resultBox').style.display = 'block';
+}
+
+async function loadExisting() {
+  try {
+    const [fr, en] = await Promise.all([
+      fetch('translations/fr/translation.json').then(r=>r.json()),
+      fetch('translations/en/translation.json').then(r=>r.json())
+    ]);
+    results.fr = fr; results.en = en;
+    document.getElementById('progSection').style.display = 'block';
+    setDot('fr','dd'); setDot('en','dd');
+    log('ok', `✓ تحميل موجود: FR ${Object.keys(fr).length} | EN ${Object.keys(en).length}`);
+    document.getElementById('resultBox').style.display = 'block';
+  } catch(e) { log('err', 'لا توجد ترجمات موجودة بعد'); }
+}
+
+function dl(lang) {
+  const json = JSON.stringify(results[lang], null, 2);
+  const a    = document.createElement('a');
+  a.href     = URL.createObjectURL(new Blob([json],{type:'application/json'}));
+  a.download = 'translation.json';
+  a.click();
+}
+
+// Init
+document.addEventListener('DOMContentLoaded', loadARKeys);
+</script>
+</body>
+</html>

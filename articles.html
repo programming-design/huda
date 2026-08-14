@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>مقالات | El Huda</title>
+<title data-i18n="مقالات_El_Huda">مقالات | El Huda</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700;900&family=Poppins:wght@300;400;600;800&family=Amiri+Quran&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
 </head>
 <body data-lang="ar">
@@ -20,7 +21,6 @@
       <small data-i18n="brand_sub">EL HUDA</small>
     </div>
   </a>
-  <div class="topbar-end">
   <nav class="links" id="navLinks">
     <a href="index.html" data-i18n="nav_home" class="">الرئيسية</a>
     <a href="quran.html" data-i18n="nav_quran" class="">القرآن</a>
@@ -32,7 +32,7 @@
     <a href="about.html" data-i18n="nav_about" class="">من نحن</a>
     <a href="tools.html" data-i18n="nav_tools" class="">أدوات</a>
   </nav>
-  <div style="display:flex; align-items:center; gap:14px;">
+  <div class="topbar-end"><div style="display:flex; align-items:center; gap:14px;">
     <div class="lang-switch">
       <select id="langSelect" aria-label="Language">
         <option value="ar">AR</option>
@@ -62,24 +62,39 @@
 <section class="reveal">
   <div class="grid">
     <a class="card reveal-scale in" href="article-qiyam.html" style="text-decoration:none; display:block;">
-      <div class="icon">🌙</div>
+      <div class="icon"><i data-lucide="moon"></i></div>
       <h4 data-i18n="art1_h">فضل قيام الليل</h4>
       <p data-i18n="art1_p">تعرف على أجر وثواب قيام الليل وكيفية أدائه بسهولة.</p>
     </a>
     <a class="card reveal-scale in" href="article-duas.html" style="text-decoration:none; display:block;">
-      <div class="icon">🤲</div>
+      <div class="icon"><i data-lucide="hands"></i></div>
       <h4 data-i18n="art2_h">أدعية يومية</h4>
       <p data-i18n="art2_p">مجموعة من الأدعية المستحبة لكل وقت ومناسبة.</p>
     </a>
     <a class="card reveal-scale in" href="article-sirah.html" style="text-decoration:none; display:block;">
-      <div class="icon">📚</div>
+      <div class="icon"><i data-lucide="library-big"></i></div>
       <h4 data-i18n="art3_h">السيرة النبوية</h4>
       <p data-i18n="art3_p">قصص وأحداث من حياة النبي محمد ﷺ تلهم وتُعلّم.</p>
     </a>
     <a class="card reveal-scale in" href="article-addictions.html" style="text-decoration:none; display:block;">
-      <div class="icon">🌱</div>
+      <div class="icon"><i data-lucide="sprout"></i></div>
       <h4 data-i18n="art4_h">الإقلاع عن الإدمان</h4>
       <p data-i18n="art4_p">دعم وإرشادات للتعافي بعون الله من العادات الضارة.</p>
+    </a>
+    <a class="card reveal-scale in" href="ramadan.html" style="text-decoration:none; display:block;">
+      <div class="icon"><i data-lucide="moon"></i></div>
+      <h4 data-i18n="nav_ramadan">رمضان</h4>
+      <p data-i18n="ramadan_lead">أحكام وأدعية وعبادات شهر الخير والبركة.</p>
+    </a>
+    <a class="card reveal-scale in" href="store-hijab.html" style="text-decoration:none; display:block;">
+      <div class="icon"><i data-lucide="user"></i></div>
+      <h4 data-i18n="nav_store">متجر الحجاب</h4>
+      <p data-i18n="store_lead">دليل متاجر الحجاب الموثوقة في المغرب وأوروبا.</p>
+    </a>
+    <a class="card reveal-scale in" href="lessons.html" style="text-decoration:none; display:block;">
+      <div class="icon"><i data-lucide="library-big"></i></div>
+      <h4 data-i18n="nav_lessons">الدروس</h4>
+      <p data-i18n="lessons_lead">دروس مبسّطة في الفقه والعقيدة والأخلاق.</p>
     </a>
   </div>
 </section>
@@ -91,13 +106,16 @@
     <a class="social-btn instagram" href="https://instagram.com" target="_blank" rel="noopener">📸 Instagram</a>
     <a class="social-btn tiktok" href="https://tiktok.com" target="_blank" rel="noopener">🎵 TikTok</a>
   </div>
-  <div class="brand-line">الهُدى · El Huda</div>
+  <div class="brand-line" data-i18n="الهُدى_El_Huda">الهُدى · El Huda</div>
   <p data-i18n="footer_quote">«وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ»</p>
   <p style="margin-top:10px;" data-i18n="footer_rights">© 2026 الهُدى. جميع الحقوق محفوظة.</p>
 </footer>
 <script src="lang.js"></script>
+<script src="i18n.js"></script>
 <script src="content.js"></script>
 <script src="render.js"></script>
 <script src="effects.js" defer></script>
+<script>if(typeof lucide!=="undefined")lucide.createIcons();
+document.addEventListener("DOMContentLoaded",function(){if(typeof lucide!=="undefined")lucide.createIcons();});</script>
 </body>
 </html>

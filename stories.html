@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>قصص الأنبياء | El Huda</title>
+<title data-i18n="قصص_الأنبياء_El_Huda">قصص الأنبياء | El Huda</title>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700;900&family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
 <style>
 .prophets-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px;padding:0 0 60px;}
 .prophet-card{
@@ -37,15 +38,17 @@
     <img class="logo-img" src="assets/logo.png" alt="Al-Huda">
     <div><h1 data-i18n="brand">الهُدى</h1><small data-i18n="brand_sub">EL HUDA</small></div>
   </a>
-  <div class="topbar-end">
   <nav class="links" id="navLinks">
-    <a href="index.html" data-i18n="nav_home">الرئيسية</a>
-    <a href="quran.html" data-i18n="nav_quran">القرآن</a>
-    <a href="articles.html" data-i18n="nav_articles" class="current">مقالات</a>
-    <a href="tools.html" data-i18n="nav_tools">أدوات</a>
-    <a href="about.html" data-i18n="nav_about">من نحن</a>
+        <a href="index.html" data-i18n="nav_home" class="">الرئيسية</a>
+    <a href="quran.html" data-i18n="nav_quran" class="">القرآن</a>
+    <a href="prayer.html" data-i18n="nav_prayer" class="">الصلاة</a>
+    <a href="hadiths.html" data-i18n="nav_hadiths" class="">أحاديث</a>
+    <a href="duas-dhikr.html" data-i18n="nav_duas" class="">أدعية وأذكار</a>
+    <a href="articles.html" data-i18n="nav_articles" class="">مقالات</a>
+    <a href="about.html" data-i18n="nav_about" class="">من نحن</a>
+    <a href="tools.html" data-i18n="nav_tools" class="">أدوات</a>
   </nav>
-  <div style="display:flex;align-items:center;gap:10px;">
+  <div class="topbar-end"><div style="display:flex;align-items:center;gap:10px;">
     <div class="lang-switch"><select id="langSelect"><option value="ar">AR</option><option value="fr">FR</option><option value="en">EN</option></select></div>
     <div class="theme-wrap">
       <button class="theme-toggle" id="themeToggle">🎨</button>
@@ -62,7 +65,7 @@
 </header>
 <section class="page-hero" style="min-height:28vh;">
   <h2 id="storiesTitle">قصص الأنبياء</h2>
-  <p class="lead" id="storiesSub">عبر ودروس من قصص الأنبياء عليهم السلام</p>
+  <p class="lead" id="storiesSub" data-i18n="عبر_ودروس_من_قصص_الأنبياء_عليهم_السلام">عبر ودروس من قصص الأنبياء عليهم السلام</p>
 </section>
 <section style="position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 4vw;">
   <div class="prophets-grid" id="prophetsGrid"></div>
@@ -73,10 +76,11 @@
     <a class="social-btn instagram" href="https://instagram.com" target="_blank" rel="noopener">📸 Instagram</a>
     <a class="social-btn tiktok" href="https://tiktok.com" target="_blank" rel="noopener">🎵 TikTok</a>
   </div>
-  <div class="brand-line">الهُدى · El Huda</div>
+  <div class="brand-line" data-i18n="الهُدى_El_Huda">الهُدى · El Huda</div>
   <p>© 2026 El Huda.</p>
 </footer>
 <script src="lang.js"></script>
+<script src="i18n.js"></script>
 <script src="content.js"></script>
 <script>
 (function(){
@@ -117,5 +121,7 @@ document.addEventListener("langchange",build);
 })();
 </script>
 <script src="effects.js" defer></script>
+<script>if(typeof lucide!=="undefined")lucide.createIcons();
+document.addEventListener("DOMContentLoaded",function(){if(typeof lucide!=="undefined")lucide.createIcons();});</script>
 </body>
 </html>

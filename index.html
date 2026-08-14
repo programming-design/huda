@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>الهدى | El Huda</title>
+<title data-i18n="الهدى_El_Huda">الهدى | El Huda</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;500;700;900&family=Poppins:wght@300;400;600;800&family=Amiri+Quran&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
 </head>
 <body data-lang="ar">
@@ -20,7 +21,6 @@
       <small data-i18n="brand_sub">EL HUDA</small>
     </div>
   </a>
-  <div class="topbar-end">
   <nav class="links" id="navLinks">
     <a href="index.html" data-i18n="nav_home" class="current">الرئيسية</a>
     <a href="quran.html" data-i18n="nav_quran" class="">القرآن</a>
@@ -32,7 +32,7 @@
     <a href="about.html" data-i18n="nav_about" class="">من نحن</a>
     <a href="tools.html" data-i18n="nav_tools" class="">أدوات</a>
   </nav>
-  <div style="display:flex; align-items:center; gap:14px;">
+  <div class="topbar-end"><div style="display:flex; align-items:center; gap:14px;">
     <div class="lang-switch">
       <select id="langSelect" aria-label="Language">
         <option value="ar">AR</option>
@@ -62,7 +62,7 @@
   <div class="cta-row">
     <a href="quran.html" class="btn primary" data-i18n="cta_primary">ابدأ القراءة</a>
     <a href="prayer.html" class="btn ghost" data-i18n="cta_ghost">مواقيت الصلاة</a>
-    <a href="tools.html" class="btn ghost">🛠 الأدوات</a>
+    <a href="tools.html" class="btn ghost" data-i18n="الأدوات_1">🛠 الأدوات</a>
   </div>
 </section>
 
@@ -99,7 +99,7 @@
     </div>
     <div class="lp-stat anim-card vis">
       <div class="lp-stat-num" data-count="6236">0</div>
-      <div class="lp-stat-label">آية</div>
+      <div class="lp-stat-label" data-i18n="آية">آية</div>
     </div>
     <div class="lp-stat anim-card vis">
       <div class="lp-stat-num" data-count="99">0</div>
@@ -111,7 +111,7 @@
     </div>
     <div class="lp-stat anim-card vis">
       <div class="lp-stat-num" data-count="3">0</div>
-      <div class="lp-stat-label">لغات</div>
+      <div class="lp-stat-label" data-i18n="لغات">لغات</div>
     </div>
   </div>
 </section>
@@ -120,49 +120,49 @@
 <section class="lp-section">
   <div class="lp-section-head reveal">
     <h2 data-i18n="tools_title">ماذا يقدم الهُدى؟</h2>
-    <p>كل ما تحتاجه في رحلتك الإيمانية في مكان واحد.</p>
+    <p data-i18n="كل_ما_تحتاجه_في_رحلتك_الإيمانية_في_مكان">كل ما تحتاجه في رحلتك الإيمانية في مكان واحد.</p>
   </div>
   <div class="lp-features">
     <div class="lp-feature anim-card">
-      <div class="feat-icon">📖</div>
+      <div class="feat-icon"><i data-lucide="book-open"></i></div>
       <div>
         <h3 data-i18n="quran_hub_read_h">المصحف الرقمي</h3>
-        <p>اقرأ القرآن بخط عثماني، استمع للتلاوات، وشاهد تلوين التجويد — مع تفسير ميسّر وقراء متعددين.</p>
+        <p data-i18n="اقرأ_القرآن_بخط_عثماني،_استمع_للتلاوات،">اقرأ القرآن بخط عثماني، استمع للتلاوات، وشاهد تلوين التجويد — مع تفسير ميسّر وقراء متعددين.</p>
       </div>
     </div>
     <div class="lp-feature anim-card">
-      <div class="feat-icon">🕒</div>
+      <div class="feat-icon"><i data-lucide="clock"></i></div>
       <div>
         <h3 data-i18n="prayer_title">مواقيت الصلاة</h3>
-        <p>توقيت دقيق للصلوات الخمس بناءً على موقعك الجغرافي، مع تمييز الصلاة القادمة تلقائيًا.</p>
+        <p data-i18n="توقيت_دقيق_للصلوات_الخمس_بناءً_على_موقعك">توقيت دقيق للصلوات الخمس بناءً على موقعك الجغرافي، مع تمييز الصلاة القادمة تلقائيًا.</p>
       </div>
     </div>
     <div class="lp-feature anim-card">
-      <div class="feat-icon">✨</div>
+      <div class="feat-icon"><i data-lucide="sparkles"></i></div>
       <div>
         <h3 data-i18n="tool_asma_h">أسماء الله الحسنى</h3>
-        <p>استعرض الأسماء التسعة والتسعين مع معانيها بثلاث لغات وتصميم جميل وبحث فوري.</p>
+        <p data-i18n="استعرض_الأسماء_التسعة_والتسعين_مع_معانيه">استعرض الأسماء التسعة والتسعين مع معانيها بثلاث لغات وتصميم جميل وبحث فوري.</p>
       </div>
     </div>
     <div class="lp-feature anim-card">
-      <div class="feat-icon">🕊️</div>
+      <div class="feat-icon"><i data-lucide="bird"></i></div>
       <div>
         <h3 data-i18n="stories_title">قصص الأنبياء</h3>
-        <p>قصص كاملة لـ25 نبيًا من القرآن الكريم، مع درس مستفاد من كل قصة.</p>
+        <p data-i18n="قصص_كاملة_لـ25_نبيًا_من_القرآن_الكريم،_م">قصص كاملة لـ25 نبيًا من القرآن الكريم، مع درس مستفاد من كل قصة.</p>
       </div>
     </div>
     <div class="lp-feature anim-card">
-      <div class="feat-icon">🧭</div>
+      <div class="feat-icon"><i data-lucide="compass"></i></div>
       <div>
         <h3 data-i18n="tool_qibla_h">اتجاه القبلة</h3>
-        <p>تحديد اتجاه القبلة لحظيًا باستخدام GPS وحساب جغرافي دقيق.</p>
+        <p data-i18n="تحديد_اتجاه_القبلة_لحظيًا_باستخدام_GPS_و">تحديد اتجاه القبلة لحظيًا باستخدام GPS وحساب جغرافي دقيق.</p>
       </div>
     </div>
     <div class="lp-feature anim-card">
-      <div class="feat-icon">🔍</div>
+      <div class="feat-icon"><i data-lucide="search"></i></div>
       <div>
         <h3 data-i18n="tool_search_h">البحث في القرآن</h3>
-        <p>ابحث عن أي كلمة في القرآن فورًا، بالعربية والإنجليزية والفرنسية.</p>
+        <p data-i18n="ابحث_عن_أي_كلمة_في_القرآن_فورًا،_بالعربي">ابحث عن أي كلمة في القرآن فورًا، بالعربية والإنجليزية والفرنسية.</p>
       </div>
     </div>
   </div>
@@ -171,48 +171,48 @@
 <!-- CTA BAND -->
 <div class="lp-cta-band">
   <h2 data-i18n="contact_lead">انضم إلى مجتمع AL-HUDA</h2>
-  <p>تعلّم، تدبّر، وتواصل مع مسلمين من حول العالم.</p>
+  <p data-i18n="تعلّم،_تدبّر،_وتواصل_مع_مسلمين_من_حول_ال">تعلّم، تدبّر، وتواصل مع مسلمين من حول العالم.</p>
   <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;">
     <a href="contact.html" class="btn primary" data-i18n="contact_join_btn">الانضمام إلى السيرفر</a>
-    <a href="tools.html" class="btn ghost">🛠 استكشف الأدوات</a>
+    <a href="tools.html" class="btn ghost" data-i18n="استكشف_الأدوات">🛠 استكشف الأدوات</a>
   </div>
 </div>
 
 <!-- SECTIONS GRID -->
 <section class="lp-section">
   <div class="lp-section-head reveal">
-    <h2>استكشف المحتوى</h2>
+    <h2 data-i18n="استكشف_المحتوى">استكشف المحتوى</h2>
   </div>
   <div class="grid">
     <a class="card anim-card" href="quran.html" style="text-decoration:none;display:block;">
-      <div class="icon">📖</div>
+      <div class="icon"><i data-lucide="book-open"></i></div>
       <h4 data-i18n="nav_quran">القرآن الكريم</h4>
       <p>تصفح، استمع، وتدبّر في تصميم هادئ ومريح.</p>
     </a>
     <a class="card anim-card" href="prayer.html" style="text-decoration:none;display:block;">
-      <div class="icon">🕒</div>
+      <div class="icon"><i data-lucide="clock"></i></div>
       <h4 data-i18n="nav_prayer">مواقيت الصلاة</h4>
       <p>تابع أوقات الصلوات الخمس بسهولة.</p>
     </a>
     <a class="card anim-card" href="hadiths.html" style="text-decoration:none;display:block;">
-      <div class="icon">📿</div>
+      <div class="icon"><i data-lucide="circle-dot"></i></div>
       <h4 data-i18n="nav_hadiths">أحاديث نبوية</h4>
-      <p>أحاديث صحيحة مختارة للتدبر والعمل.</p>
+      <p data-i18n="أحاديث_صحيحة_مختارة_للتدبر_والعمل">أحاديث صحيحة مختارة للتدبر والعمل.</p>
     </a>
     <a class="card anim-card" href="duas-dhikr.html" style="text-decoration:none;display:block;">
-      <div class="icon">🤲</div>
+      <div class="icon"><i data-lucide="hands"></i></div>
       <h4 data-i18n="nav_duas">أدعية وأذكار</h4>
-      <p>أذكار وأدعية يومية من السنة النبوية.</p>
+      <p data-i18n="أذكار_وأدعية_يومية_من_السنة_النبوية">أذكار وأدعية يومية من السنة النبوية.</p>
     </a>
     <a class="card anim-card" href="stories.html" style="text-decoration:none;display:block;">
-      <div class="icon">🕊️</div>
+      <div class="icon"><i data-lucide="bird"></i></div>
       <h4 data-i18n="nav_stories">قصص الأنبياء</h4>
-      <p>قصص كاملة لـ25 نبيًا بثلاث لغات.</p>
+      <p data-i18n="قصص_كاملة_لـ25_نبيًا_بثلاث_لغات">قصص كاملة لـ25 نبيًا بثلاث لغات.</p>
     </a>
     <a class="card anim-card" href="tools.html" style="text-decoration:none;display:block;">
-      <div class="icon">🛠</div>
+      <div class="icon"><i data-lucide="wrench"></i></div>
       <h4 data-i18n="nav_tools">الأدوات</h4>
-      <p>قبلة، حاسبة زكاة، تقويم هجري، بحث قرآني والمزيد.</p>
+      <p data-i18n="قبلة،_حاسبة_زكاة،_تقويم_هجري،_بحث_قرآني">قبلة، حاسبة زكاة، تقويم هجري، بحث قرآني والمزيد.</p>
     </a>
   </div>
 </section>
@@ -224,13 +224,16 @@
     <a class="social-btn instagram" href="https://instagram.com" target="_blank" rel="noopener">📸 Instagram</a>
     <a class="social-btn tiktok" href="https://tiktok.com" target="_blank" rel="noopener">🎵 TikTok</a>
   </div>
-  <div class="brand-line">الهُدى · El Huda</div>
+  <div class="brand-line" data-i18n="الهُدى_El_Huda">الهُدى · El Huda</div>
   <p data-i18n="footer_quote">«وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ»</p>
   <p style="margin-top:10px;" data-i18n="footer_rights">© 2026 الهُدى. جميع الحقوق محفوظة.</p>
 </footer>
 <script src="lang.js"></script>
+<script src="i18n.js"></script>
 <script src="content.js"></script>
 <script src="render.js"></script>
 <script src="effects.js" defer></script>
+<script>if(typeof lucide!=="undefined")lucide.createIcons();
+document.addEventListener("DOMContentLoaded",function(){if(typeof lucide!=="undefined")lucide.createIcons();});</script>
 </body>
 </html>

@@ -177,7 +177,50 @@ const translations = {
     about_h2:"قيمنا",
     about_p3:"الدقة في المصادر، البساطة في التصميم، والاحترام لكل زائر بغض النظر عن لغته أو خلفيته.",
 
-    footer_quote:"«وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ»", footer_rights:"© 2026 الهُدى. جميع الحقوق محفوظة."
+    footer_quote:"«وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ»", footer_rights:"© 2026 الهُدى. جميع الحقوق محفوظة.",
+
+    nav_ramadan:"رمضان", nav_store:"متجر الحجاب", nav_lessons:"الدروس",
+
+    ramadan_title:"شهر رمضان المبارك", ramadan_lead:"أحكام وأدعية وعبادات شهر الخير والبركة.",
+    ramadan_countdown_label:"الوقت المتبقي على رمضان القادم",
+    cd_days:"يوم", cd_hours:"ساعة", cd_mins:"دقيقة", cd_secs:"ثانية",
+    ramadan_times_h:"أوقات السحور والإفطار",
+    ramadan_suhoor:"السحور", ramadan_suhoor_p:"قبيل أذان الفجر — استيقظ مبكرًا وتسحّر فإن في السحور بركة.",
+    ramadan_iftar:"الإفطار", ramadan_iftar_p:"عند أذان المغرب — أفطر على تمر وماء واحرص على دعاء الإفطار.",
+    ramadan_guide_h:"دليل رمضان",
+    ram_card1_h:"أركان الصيام", ram_card1_p:"الإمساك عن المفطرات من الفجر إلى المغرب بنية صادقة.",
+    ram_card2_h:"مفطرات الصيام", ram_card2_p:"الأكل والشرب والجماع عمدًا — أما النسيان فلا يفسد الصوم.",
+    ram_card3_h:"مستحبات رمضان", ram_card3_p:"تلاوة القرآن، قيام الليل، الاعتكاف، والإكثار من الصدقة.",
+    ram_card4_h:"ليلة القدر", ram_card4_p:"خير من ألف شهر — تُلتمس في الأوتار من العشر الأخيرة.",
+    ram_card5_h:"دعاء الإفطار", ram_card5_p:"«اللَّهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ...»",
+    ram_card6_h:"زكاة الفطر", ram_card6_p:"تجب على كل مسلم قبيل صلاة العيد — صاع من قوت البلد.",
+    ramadan_ayahs_h:"آيات عن الصيام",
+    ramadan_deeds_h:"برنامج يومي مقترح",
+    deed1:"الاستيقاظ للسحور والصلاة — الفجر في وقته",
+    deed2:"قراءة جزء من القرآن بعد الفجر",
+    deed3:"الإكثار من الاستغفار والذكر في النهار",
+    deed4:"حضور صلاة الجماعة والتراويح",
+    deed5:"قيام الليل وإحياء الأوتار من العشر الأخيرة",
+    deed6:"الصدقة اليومية ولو بالقليل",
+
+    store_title:"🧕 متجر الحجاب", store_lead:"دليل متاجر الحجاب الموثوقة في المغرب وأوروبا — مصنّفة حسب المنطقة.",
+    store_note:"هذه القائمة دليل إرشادي للمتاجر المعروفة. إن كنتِ صاحبة متجر وتودّين الإدراج، تواصلي معنا.",
+    filter_all:"الكل", filter_maroc:"🇲🇦 المغرب", filter_france:"🇫🇷 فرنسا", filter_online:"🌐 أونلاين",
+
+    lessons_title:"📚 الدروس الإسلامية", lessons_lead:"دروس مبسّطة في الفقه والعقيدة والأخلاق — للمبتدئ والمتقدم.",
+    cat_zawaj:"💍 الزواج", cat_aqeedah:"🌟 العقيدة", cat_fiqh:"📋 الفقه", cat_akhlaq:"💎 الأخلاق", cat_family:"👨‍👩‍👧 الأسرة",
+    lesson_zawaj1_h:"شروط صحة عقد الزواج", lesson_zawaj1_p:"تعرف على الشروط الشرعية اللازمة لصحة عقد الزواج في الإسلام.",
+    lesson_zawaj2_h:"حقوق الزوجين وواجباتهما", lesson_zawaj2_p:"ما الذي يجب على الزوج تجاه زوجته والعكس.",
+    lesson_zawaj3_h:"الخطبة وآدابها", lesson_zawaj3_p:"آداب الخطبة الشرعية، ما يجوز وما لا يجوز للخاطب.",
+    lesson_zawaj4_h:"الطلاق وأحكامه", lesson_zawaj4_p:"أنواع الطلاق، العدة، والحقوق المالية — أحكام موضحة.",
+    lesson_aqeedah1_h:"أركان الإيمان الستة", lesson_aqeedah1_p:"ما يجب على كل مسلم الإيمان به.",
+    lesson_aqeedah2_h:"التوحيد وأنواعه", lesson_aqeedah2_p:"توحيد الربوبية والألوهية والأسماء والصفات.",
+    lesson_fiqh1_h:"الطهارة وأحكام الوضوء", lesson_fiqh1_p:"شروط الوضوء وفرائضه وسننه ونواقضه.",
+    lesson_fiqh2_h:"أركان الصلاة وواجباتها", lesson_fiqh2_p:"ما تصح به الصلاة وما يُبطلها.",
+    lesson_akhlaq1_h:"الصدق وأثره في حياة المسلم", lesson_akhlaq1_p:"فضل الصدق وكيف يبني شخصية موثوقة.",
+    lesson_akhlaq2_h:"الصبر والشكر — ركيزتا السعادة", lesson_akhlaq2_p:"كيف يجعل الإسلام من الصبر والشكر طريقًا للراحة.",
+    lesson_family1_h:"تربية الأبناء في الإسلام", lesson_family1_p:"مبادئ التربية الإسلامية للطفل منذ الولادة.",
+    lesson_family2_h:"بر الوالدين — أعلى الواجبات", lesson_family2_p:"فضل بر الوالدين وكيفية التعامل مع الوالدين."
   },
 
   en: {
@@ -358,7 +401,97 @@ const translations = {
     about_h2:"Our Values",
     about_p3:"Accuracy in sources, simplicity in design, and respect for every visitor regardless of their language or background.",
 
-    footer_quote:"\u201CAnd cooperate in righteousness and piety\u201D", footer_rights:"© 2026 El Huda. All rights reserved."
+    footer_quote:"\u201CAnd cooperate in righteousness and piety\u201D", footer_rights:"© 2026 El Huda. All rights reserved.",
+
+    nav_ramadan:"Ramadan", nav_store:"Hijab Store", nav_lessons:"Lessons",
+    ramadan_title:"The Blessed Month of Ramadan", ramadan_lead:"Rulings, duas and worship for the month of goodness.",
+    ramadan_countdown_label:"Time remaining until next Ramadan",
+    cd_days:"days", cd_hours:"hours", cd_mins:"min", cd_secs:"sec",
+    ramadan_times_h:"Suhoor & Iftar times",
+    ramadan_suhoor:"Suhoor", ramadan_suhoor_p:"Before Fajr — wake early, for there is blessing in the pre-dawn meal.",
+    ramadan_iftar:"Iftar", ramadan_iftar_p:"At Maghrib — break your fast with dates and water and say the iftar dua.",
+    ramadan_guide_h:"Ramadan Guide",
+    ram_card1_h:"Pillars of fasting", ram_card1_p:"Abstaining from all nullifiers from Fajr to Maghrib with sincere intention.",
+    ram_card2_h:"What breaks the fast", ram_card2_p:"Eating, drinking or intercourse intentionally — forgetting does not break the fast.",
+    ram_card3_h:"Recommended acts", ram_card3_p:"Quran recitation, night prayer, i'tikaf, and increased charity.",
+    ram_card4_h:"Laylat al-Qadr", ram_card4_p:"Better than a thousand months — seek it in the odd nights of the last ten days.",
+    ram_card5_h:"Iftar dua", ram_card5_p:"\"O Allah, for You I fasted and upon Your provision I break my fast...\"",
+    ram_card6_h:"Zakat al-Fitr", ram_card6_p:"Obligatory on every Muslim before Eid prayer.",
+    ramadan_ayahs_h:"Verses about fasting", ramadan_deeds_h:"Suggested daily schedule",
+    deed1:"Wake up for suhoor and Fajr prayer", deed2:"Read a portion of the Quran after Fajr",
+    deed3:"Increase dhikr and istighfar during the day", deed4:"Attend Jama'ah and Tarawih prayers",
+    deed5:"Night prayer in the last ten nights", deed6:"Daily charity, even a small amount",
+    store_title:"🧕 Hijab Store", store_lead:"A directory of trusted hijab stores in Morocco and Europe.",
+    store_note:"This is an informational directory. If you own a store and wish to be listed, contact us.",
+    filter_all:"All", filter_maroc:"🇲🇦 Morocco", filter_france:"🇫🇷 France", filter_online:"🌐 Online",
+    lessons_title:"📚 Islamic Lessons", lessons_lead:"Simplified lessons in fiqh, aqeedah and ethics.",
+    cat_zawaj:"💍 Marriage", cat_aqeedah:"🌟 Aqeedah", cat_fiqh:"📋 Fiqh", cat_akhlaq:"💎 Ethics", cat_family:"👨‍👩‍👧 Family",
+    lesson_zawaj1_h:"Conditions for a valid marriage", lesson_zawaj1_p:"The legal conditions required for a valid marriage in Islam.",
+    lesson_zawaj2_h:"Rights and duties of spouses", lesson_zawaj2_p:"A comprehensive guide from Quran and Sunnah.",
+    lesson_zawaj3_h:"Engagement and its etiquette", lesson_zawaj3_p:"What is permitted during the engagement period.",
+    lesson_zawaj4_h:"Divorce and its rulings", lesson_zawaj4_p:"Types of divorce, iddah, and financial rights explained.",
+    lesson_aqeedah1_h:"The six pillars of faith", lesson_aqeedah1_p:"What every Muslim must believe in.",
+    lesson_aqeedah2_h:"Tawhid and its types", lesson_aqeedah2_p:"Tawhid of Lordship, Worship, and Names & Attributes.",
+    lesson_fiqh1_h:"Purification and wudu rulings", lesson_fiqh1_p:"Obligatory acts, sunnah acts, and what nullifies wudu.",
+    lesson_fiqh2_h:"Pillars and requirements of prayer", lesson_fiqh2_p:"What validates and invalidates the prayer.",
+    lesson_akhlaq1_h:"Truthfulness and its impact", lesson_akhlaq1_p:"The virtue of truthfulness and building a trustworthy character.",
+    lesson_akhlaq2_h:"Patience and gratitude", lesson_akhlaq2_p:"How Islam makes patience and gratitude a path to inner peace.",
+    lesson_family1_h:"Raising children in Islam", lesson_family1_p:"Principles of Islamic upbringing from birth.",
+    lesson_family2_h:"Honoring parents — a supreme duty", lesson_family2_p:"The virtue of honoring parents and how to do so wisely."
+  ,
+    brand_sub:"EL HUDA",
+    footer_rights:"© 2026 El Huda. All rights reserved.",
+    nav_home:"Home", nav_quran:"Quran", nav_prayer:"Prayer",
+    nav_duas:"Duas & Dhikr", nav_stories:"Prophets Stories", nav_articles:"Articles",
+    nav_about:"About", nav_tools:"Tools", nav_lessons:"Lessons", nav_store:"Hijab Store", nav_ramadan:"Ramadan",
+    story_back:"← All Stories", story_next:"Next →",
+    font_inc:"A+", font_label:"Font size",
+    mark_clear:"Remove", mark_done:"Saved", mark_review:"To review",
+    style_simple:"Simple Script", style_tajweed:"Tajweed Colors",
+    tw_hamzat:"Hamzat wasl / Silent letters", tw_idgham:"Idgham", tw_ikhfa:"Ikhfa / Iqlab",
+    tw_madd:"Madd", tw_qalqalah:"Qalqalah",
+    ayah_ref:"Surah Ta-Ha — Verse 114",
+    quran_hub_read_p:"Browse the full Quranic text in a clear font, with translation.",
+    quran_hub_listen_p:"Listen to each verse recited by Sheikh Mishary Al-Afasy.",
+    quran_hub_tafsir_p:"Read a simplified tafsir of each verse from trusted sources.",
+    faq_lead:"Simple answers to common questions about daily worship.",
+    tracker_add_btn:"Add", tracker_lead:"Track your daily Quran reading or memorization progress.",
+    tracker_log_h:"Log",
+    contact_lead:"Join the AL-HUDA community on Discord for discussion and learning.",
+    library_lead:"Links to trusted sources for free Islamic books to read and download.",
+    cta_ghost:"Prayer Times",
+    search_btn:"Search", search_lead:"Search for any word or phrase in the Holy Quran.",
+    p_asr:"Asr", p_dhuhr:"Dhuhr", p_isha:"Isha", p_maghrib:"Maghrib", p_sunrise:"Sunrise",
+    tool_asma_p:"The 99 Names with their meanings.",
+    tool_contact_p:"Join our community on Discord.",
+    tool_faq_p:"Answers to common questions about worship.",
+    tool_hijri_p:"Today's Hijri date and upcoming occasions.",
+    tool_library_p:"Links to trusted free Islamic books.",
+    tool_qibla_p:"Find the Qibla direction from your location.",
+    tool_search_p:"Search for a word or verse in the Holy Quran.",
+    tool_tracker_p:"Track your daily reading and memorization progress.",
+    tool_zakat_p:"Calculate your Zakat on money and gold easily.",
+    tools_lead:"A set of tools to help you in your daily worship.",
+    audio_surah:"Full Surah",
+    zakat_gold_label:"Gold / Silver value",
+    zakat_lead:"Calculate your Zakat (2.5%) if nisab is reached and a full year has passed.",
+    zakat_result_label:"Zakat due:",
+    qibla_lead:"Determines the Qibla direction (Kaaba) from your current location.",
+    qibla_result_label:"Qibla direction from North:",
+    art1_p:"Learn about the reward of night prayer and how to perform it easily.",
+    art2_p:"A collection of recommended duas for every time and occasion.",
+    art3_p:"Stories and events from the life of Prophet Muhammad peace be upon him.",
+    art4_p:"Support and guidance for recovery with Allah's help from harmful habits.",
+    lessons_lead:"Simplified lessons in fiqh, aqeedah and ethics — for all levels.",
+    ramadan_lead:"Rulings, duas and worship for the blessed month of Ramadan.",
+    store_lead:"A directory of trusted hijab stores in Morocco and Europe.",
+    hijri_ev2:"Day of Ashura — 10 Muharram",
+    hijri_ev3:"Prophet's Birthday — 12 Rabi al-Awwal",
+    hijri_ev5:"Eid al-Fitr — 1 Shawwal",
+    hijri_ev6:"Day of Arafah and Eid al-Adha — 9-10 Dhul Hijjah",
+    hijri_events_h:"Important Islamic Occasions",
+    hijri_lead:"The current Hijri date and upcoming Islamic occasions."
+
   },
 
   fr: {
@@ -539,28 +672,118 @@ const translations = {
     about_h2:"Nos valeurs",
     about_p3:"La rigueur des sources, la simplicité du design, et le respect de chaque visiteur, quelle que soit sa langue ou son origine.",
 
-    footer_quote:"« Et entraidez-vous dans la bonté et la piété »", footer_rights:"© 2026 El Huda. Tous droits réservés."
+    footer_quote:"« Et entraidez-vous dans la bonté et la piété »", footer_rights:"© 2026 El Huda. Tous droits réservés.",
+
+    nav_ramadan:"Ramadan", nav_store:"Boutique Hijab", nav_lessons:"Cours",
+    ramadan_title:"Le Mois Béni du Ramadan", ramadan_lead:"Règles, invocations et adorations du mois de la bonté.",
+    ramadan_countdown_label:"Temps restant avant le prochain Ramadan",
+    cd_days:"jours", cd_hours:"heures", cd_mins:"min", cd_secs:"sec",
+    ramadan_times_h:"Horaires Suhoor & Iftar",
+    ramadan_suhoor:"Suhoor", ramadan_suhoor_p:"Avant l'adhan du Fajr — levez-vous tôt, car il y a une bénédiction dans le repas pré-aube.",
+    ramadan_iftar:"Iftar", ramadan_iftar_p:"À l'adhan du Maghrib — rompez le jeûne avec des dattes et de l'eau.",
+    ramadan_guide_h:"Guide du Ramadan",
+    ram_card1_h:"Piliers du jeûne", ram_card1_p:"S'abstenir de tout ce qui rompt le jeûne du Fajr au Maghrib avec une intention sincère.",
+    ram_card2_h:"Ce qui rompt le jeûne", ram_card2_p:"Manger, boire ou avoir des relations intentionnellement — oublier ne rompt pas le jeûne.",
+    ram_card3_h:"Actes recommandés", ram_card3_p:"Récitation du Coran, prière de nuit, i'tikaf et augmentation des aumônes.",
+    ram_card4_h:"Laylat al-Qadr", ram_card4_p:"Meilleure que mille mois — cherchez-la dans les nuits impaires des dix derniers jours.",
+    ram_card5_h:"Dua de l'iftar", ram_card5_p:"« Ô Allah, c'est pour Toi que j'ai jeûné et c'est avec Ta provision que je romps le jeûne... »",
+    ram_card6_h:"Zakat al-Fitr", ram_card6_p:"Obligatoire pour chaque musulman avant la prière de l'Aïd.",
+    ramadan_ayahs_h:"Versets sur le jeûne", ramadan_deeds_h:"Programme quotidien suggéré",
+    deed1:"Se lever pour le suhoor et la prière du Fajr", deed2:"Lire une partie du Coran après le Fajr",
+    deed3:"Multiplier le dhikr et l'istighfar dans la journée", deed4:"Assister à la prière en groupe et aux Tarawih",
+    deed5:"Prière de nuit dans les dix dernières nuits", deed6:"Aumône quotidienne, même modeste",
+    store_title:"🧕 Boutique Hijab", store_lead:"Un annuaire de boutiques hijab de confiance au Maroc et en Europe.",
+    store_note:"Ceci est un annuaire indicatif. Si vous possédez une boutique et souhaitez y figurer, contactez-nous.",
+    filter_all:"Tout", filter_maroc:"🇲🇦 Maroc", filter_france:"🇫🇷 France", filter_online:"🌐 En ligne",
+    lessons_title:"📚 Cours Islamiques", lessons_lead:"Cours simplifiés en fiqh, aqîda et éthique — pour débutants et avancés.",
+    cat_zawaj:"💍 Mariage", cat_aqeedah:"🌟 Aqîda", cat_fiqh:"📋 Fiqh", cat_akhlaq:"💎 Éthique", cat_family:"👨‍👩‍👧 Famille",
+    lesson_zawaj1_h:"Conditions du contrat de mariage", lesson_zawaj1_p:"Les conditions légales pour la validité du mariage en Islam.",
+    lesson_zawaj2_h:"Droits et devoirs des époux", lesson_zawaj2_p:"Un guide complet du Coran et de la Sunna.",
+    lesson_zawaj3_h:"Les fiançailles et leur étiquette", lesson_zawaj3_p:"Ce qui est permis pendant la période de fiançailles.",
+    lesson_zawaj4_h:"Le divorce et ses règles", lesson_zawaj4_p:"Types de divorce, période d'attente et droits financiers.",
+    lesson_aqeedah1_h:"Les six piliers de la foi", lesson_aqeedah1_p:"Ce que tout musulman doit croire.",
+    lesson_aqeedah2_h:"Le Tawhid et ses types", lesson_aqeedah2_p:"Tawhid de la Seigneurie, de l'Adoration, et des Noms et Attributs.",
+    lesson_fiqh1_h:"La purification et les règles du wudu", lesson_fiqh1_p:"Actes obligatoires, sunnah et ce qui annule le wudu.",
+    lesson_fiqh2_h:"Piliers et conditions de la prière", lesson_fiqh2_p:"Ce qui valide et invalide la prière.",
+    lesson_akhlaq1_h:"La véracité et son impact", lesson_akhlaq1_p:"La vertu de la véracité et construire un caractère digne de confiance.",
+    lesson_akhlaq2_h:"Patience et gratitude", lesson_akhlaq2_p:"Comment l'Islam fait de la patience et de la gratitude une voie vers la sérénité.",
+    lesson_family1_h:"L'éducation des enfants en Islam", lesson_family1_p:"Principes de l'éducation islamique depuis la naissance.",
+    lesson_family2_h:"La bonté envers les parents", lesson_family2_p:"La vertu d'honorer ses parents et comment le faire avec sagesse.",
+    brand_sub:"EL HUDA",
+    footer_rights:"© 2026 El Huda. Tous droits réservés.",
+    nav_home:"Accueil", nav_quran:"Coran", nav_prayer:"Prière",
+    nav_duas:"Invocations & Dhikr", nav_stories:"Histoires des Prophètes", nav_articles:"Articles",
+    nav_about:"À propos", nav_tools:"Outils", nav_lessons:"Cours", nav_store:"Boutique Hijab", nav_ramadan:"Ramadan",
+    story_back:"← Toutes les histoires", story_next:"Suivant →",
+    font_inc:"A+", font_label:"Taille de police",
+    mark_clear:"Supprimer", mark_done:"Enregistré", mark_review:"À revoir",
+    style_simple:"Écriture simplifiée", style_tajweed:"Couleurs Tajwid",
+    tw_hamzat:"Hamzat wasl / Lettres silencieuses", tw_idgham:"Idgham", tw_ikhfa:"Ikhfa / Iqlab",
+    tw_madd:"Madd", tw_qalqalah:"Qalqalah",
+    ayah_ref:"Sourate Ta-Ha — Verset 114",
+    quran_hub_read_p:"Parcourez le texte coranique complet avec traduction.",
+    quran_hub_listen_p:"Écoutez chaque verset récité par le Cheikh Mishary Al-Afasy.",
+    quran_hub_tafsir_p:"Lisez un tafsir simplifié de chaque verset.",
+    faq_lead:"Réponses simples aux questions courantes sur le culte quotidien.",
+    tracker_add_btn:"Ajouter", tracker_lead:"Suivez votre progression quotidienne dans la lecture ou la mémorisation du Coran.",
+    tracker_log_h:"Journal",
+    contact_lead:"Rejoignez la communauté AL-HUDA sur Discord pour discuter et apprendre.",
+    library_lead:"Liens vers des sources fiables de livres islamiques gratuits.",
+    cta_ghost:"Horaires de prière",
+    search_btn:"Chercher", search_lead:"Recherchez n'importe quel mot ou phrase dans le Saint Coran.",
+    p_asr:"Asr", p_dhuhr:"Dhuhr", p_isha:"Isha", p_maghrib:"Maghrib", p_sunrise:"Lever du soleil",
+    tool_asma_p:"Les 99 Noms avec leurs significations.",
+    tool_contact_p:"Rejoignez notre communauté sur Discord.",
+    tool_faq_p:"Réponses aux questions courantes sur le culte.",
+    tool_hijri_p:"La date Hégirique d'aujourd'hui et les prochaines occasions.",
+    tool_library_p:"Liens vers des livres islamiques fiables et gratuits.",
+    tool_qibla_p:"Trouvez la direction de la Qibla depuis votre position.",
+    tool_search_p:"Recherchez un mot ou un verset dans le Saint Coran.",
+    tool_tracker_p:"Suivez vos progrès quotidiens en lecture et mémorisation.",
+    tool_zakat_p:"Calculez votre Zakat sur l'argent et l'or facilement.",
+    tools_lead:"Un ensemble d'outils pour vous aider dans votre culte quotidien.",
+    audio_surah:"Sourate complète",
+    zakat_gold_label:"Valeur de l'or / argent",
+    zakat_lead:"Calculez votre Zakat (2.5%) si le nisab est atteint et qu'une année s'est écoulée.",
+    zakat_result_label:"Zakat due :",
+    qibla_lead:"Détermine la direction de la Qibla (Kaaba) depuis votre position actuelle.",
+    qibla_result_label:"Direction de la Qibla depuis le Nord :",
+    art1_p:"Découvrez la récompense de la prière de nuit et comment la pratiquer facilement.",
+    art2_p:"Une collection d'invocations recommandées pour chaque moment et occasion.",
+    art3_p:"Histoires et événements de la vie du Prophète Muhammad paix soit sur lui.",
+    art4_p:"Soutien et conseils pour se rétablir avec l'aide d'Allah des mauvaises habitudes.",
+    lessons_lead:"Cours simplifiés en fiqh, aqîda et éthique — pour tous les niveaux.",
+    ramadan_lead:"Règles, invocations et adorations du mois béni du Ramadan.",
+    store_lead:"Un annuaire de boutiques hijab de confiance au Maroc et en Europe.",
+    hijri_ev2:"Jour d'Achoura — 10 Mouharram",
+    hijri_ev3:"Anniversaire du Prophète — 12 Rabi al-Awwal",
+    hijri_ev5:"Aïd al-Fitr — 1er Chawwal",
+    hijri_ev6:"Jour d'Arafa et Aïd al-Adha — 9-10 Dhul Hijja",
+    hijri_events_h:"Occasions islamiques importantes",
+    hijri_lead:"La date Hégirique actuelle et les prochaines occasions islamiques importantes."
+
   }
 };
 
 function setLang(lang){
+  // i18next handles translation
+  if(typeof window.switchLang !== 'undefined'){
+    window.switchLang(lang);
+    return;
+  }
+  // Fallback
   const dict = translations[lang];
+  if(!dict) return;
   document.querySelectorAll('[data-i18n]').forEach(el=>{
     const key = el.getAttribute('data-i18n');
     if(dict[key]) el.innerHTML = dict[key];
   });
-  document.querySelectorAll('[data-i18n-placeholder]').forEach(el=>{
-    const key = el.getAttribute('data-i18n-placeholder');
-    if(dict[key]) el.setAttribute('placeholder', dict[key]);
-  });
   document.body.setAttribute('data-lang', lang);
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-  document.querySelectorAll('#langSelect').forEach(sel=>{
-    sel.value = lang;
-  });
+  document.querySelectorAll('#langSelect').forEach(s=>s.value=lang);
   localStorage.setItem('elhuda_lang', lang);
-  document.dispatchEvent(new CustomEvent('langchange', {detail:{lang}}));
+  document.dispatchEvent(new CustomEvent('langchange',{detail:{lang}}));
 }
 
 document.addEventListener('DOMContentLoaded', ()=>{
@@ -574,18 +797,15 @@ document.addEventListener('DOMContentLoaded', ()=>{
       e.stopPropagation();
       navLinks.classList.toggle('open');
     });
-    // Close on link click
     navLinks.querySelectorAll('a').forEach(a=>{
       a.addEventListener('click', ()=> navLinks.classList.remove('open'));
     });
-    // Close on outside click
     document.addEventListener('click', (e)=>{
       if(!toggle.contains(e.target) && !navLinks.contains(e.target)){
         navLinks.classList.remove('open');
       }
     });
   }
-  // Defer so render.js DOMContentLoaded handler runs first and registers langchange listener
   setTimeout(()=>{
     const saved = localStorage.getItem('elhuda_lang');
     if(saved && translations[saved]) setLang(saved);
@@ -600,25 +820,16 @@ function setTheme(theme){
     btn.classList.toggle('active', btn.getAttribute('data-theme') === theme);
   });
 }
-document.addEventListener('DOMContentLoaded', ()=>{
-  const saved = localStorage.getItem('elhuda_theme') || 'dark';
-  setTheme(saved);
-
-  // Theme panels (all pages)
-  document.querySelectorAll('.theme-toggle').forEach(toggle=>{
-    const panel = toggle.nextElementSibling;
-    if(!panel || !panel.classList.contains('theme-panel')) return;
-    toggle.addEventListener('click', (e)=>{
-      e.stopPropagation();
-      document.querySelectorAll('.theme-panel.open').forEach(p=>{ if(p!==panel) p.classList.remove('open'); });
-      panel.classList.toggle('open');
-    });
-    panel.querySelectorAll('.theme-option').forEach(btn=>{
-      btn.addEventListener('click', ()=>{
-        setTheme(btn.getAttribute('data-theme'));
-        panel.classList.remove('open');
-      });
-    });
+document.addEventListener('DOMContentLoaded',()=>{
+  document.querySelectorAll('#langSelect').forEach(sel=>{
+    sel.addEventListener('change',()=>setLang(sel.value));
   });
-  document.addEventListener('click', ()=> document.querySelectorAll('.theme-panel.open').forEach(p=>p.classList.remove('open')));
+  const toggle=document.getElementById('menuToggle');
+  const navLinks=document.getElementById('navLinks');
+  if(toggle&&navLinks){
+    toggle.addEventListener('click',(e)=>{e.stopPropagation();navLinks.classList.toggle('open');});
+    navLinks.querySelectorAll('a').forEach(a=>{a.addEventListener('click',()=>navLinks.classList.remove('open'));});
+    document.addEventListener('click',(e)=>{if(!toggle.contains(e.target)&&!navLinks.contains(e.target)){navLinks.classList.remove('open');}});
+  }
+  // i18n.js handles language restoration
 });
